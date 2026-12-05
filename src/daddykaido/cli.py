@@ -15,10 +15,11 @@ from daddykaido.cli_hear import hear_app, models_app
 from daddykaido.cli_hunt import hunt_app
 from daddykaido.cli_library import credits_app, library_app, sources_app
 from daddykaido.cli_llm import baddy_app, llm_app, providers_app
+from daddykaido.cli_publish import publish_cli
 from daddykaido.cli_qa import qa_app
 from daddykaido.cli_qa_variants import feedback_app, release_app, variants_app
 from daddykaido.cli_render import export_app, render_app
-from daddykaido.cli_support import JsonOpt, RuntimeBundle, collect_doctor_report, emit_output, handle_cli_error
+from daddykaido.cli_support import JsonOpt, RuntimeBundle, emit_output, handle_cli_error
 from daddykaido.commands.batch import describe_commands, execute_batch
 from daddykaido.config import save_config
 from daddykaido.llm.hub import build_hub_snapshot, count_configured_providers, render_hub, run_hub_interactive
@@ -31,11 +32,16 @@ from daddykaido.project.validate import validate_project
 from daddykaido.skills.loader import discover_skills
 
 app = typer.Typer(
-    help="Daddy Kaido — Autonomous AI-operated open-source video editing engine.",
+    help="Daddy Kaido — Autonomous AI-operated open-source video editing engine (zero telemetry).",
     no_args_is_help=False,
 )
 plugins_app = typer.Typer(help="Inspect discovered plugins.")
 skills_app = typer.Typer(help="Inspect editorial skill modules.")
+studio_app = typer.Typer(help="Local Studio (mobile-friendly, offline-capable).")
+taste_cli_app = typer.Typer(help="Taste learning memory.")
+channel_cli_app = typer.Typer(help="Channel kits.")
+agent_cli_app = typer.Typer(help="Agent interfaces (manifest, MCP).")
+plugin_cli_app = typer.Typer(help="Plugin kit (package, install, scaffold).")
 
 app.add_typer(providers_app, name="providers")
 app.add_typer(baddy_app, name="baddy")
@@ -57,8 +63,40 @@ app.add_typer(qa_app, name="qa")
 app.add_typer(variants_app, name="variants")
 app.add_typer(release_app, name="release")
 app.add_typer(feedback_app, name="feedback")
+app.add_typer(publish_cli, name="publish")
 app.add_typer(plugins_app, name="plugins")
 app.add_typer(skills_app, name="skills")
+
+# Lazy imports for pipeline/taste/studio to keep core without extras
+try:
+    from daddykaido.cli_pipeline import make_app
+    app.add_typer(make_app)
+except Exception:
+    pass
+try:
+    from daddykaido.cli_taste import taste_app as _t_app, channel_app as _c_app
+    app.add_typer(_t_app, name="taste")
+    app.add_typer(_c_app, name="channel")
+except Exception:
+    pass
+
+# Studio CLI is added via cli_studio if available
+try:
+    from daddykaido.cli_studio import studio_app as _s_app
+    app.add_typer(_s_app, name="studio")
+except Exception:
+    pass
+try:
+    from daddykaido.cli_agent import agent_app as _a_app
+    app.add_typer(_a_app, name="agent")
+    app.add_typer(_a_app, name="mcp")
+except Exception:
+    pass
+try:
+    from daddykaido.cli_pluginkit import plugin_app as _p_app
+    app.add_typer(_p_app, name="plugin")
+except Exception:
+    pass
 
 
 @app.callback(invoke_without_command=True)
@@ -108,23 +146,67 @@ def cmd_init(
 
 @app.command("doctor")
 def cmd_doctor(as_json: bool = JsonOpt) -> None:
-    """Check Python, FFmpeg, disk space, writable folders, plugins, and configured provider keys."""
+    """Consolidated health check: Python, FFmpeg, disk, models, providers, sources, vision, studio extras."""
     try:
+        from daddykaido.doctor import collect_doctor
         rt = RuntimeBundle()
-        rep = collect_doctor_report(rt)
-        ff_line = rep["ffmpeg"]["version"] if rep["ffmpeg"]["installed"] else f"MISSING ({rep['ffmpeg']['fix_hint']})"
-        human = (
-            f"[bold]Daddy Kaido Doctor[/bold] (v{rep['version']})\n"
-            f"  Python: {rep['python']['version']} (ok={rep['python']['ok']})\n"
-            f"  FFmpeg: {ff_line}\n"
-            f"  Disk Free: {rep['disk_free_gb']} GB | Workspace: {rep['workspace_dir']}\n"
-            f"  Writable Folders: {all(rep['writable_folders'].values())} ({rep['writable_folders']})\n"
-            f"  Providers w/ Keys: {rep['providers_with_keys']} | {rep['baddy']['label']}: {'ON' if rep['baddy']['enabled'] else 'OFF'}\n"
-            f"  Enabled Plugins: {rep['plugins_enabled']}"
-        )
+        rep = collect_doctor(rt.config)
+        human = f"[bold]Daddy Kaido Doctor[/bold] Readiness {rep['readiness_score']}/100\n" + "\n".join(f"  {c['check']}: {'✅' if c['ok'] else '❌'} {c['details']} (hint: {c['fix_hint']})" for c in rep["checks"])
         emit_output(rep, as_json, human)
     except Exception as exc:
         handle_cli_error(exc, as_json)
+
+
+@app.command("setup")
+def cmd_setup(as_json: bool = JsonOpt) -> None:
+    """Run setup wizard: workspace, FFmpeg, models, fonts, Providers Hub, self-test."""
+    try:
+        from daddykaido.setup_wizard import run_setup
+        rt = RuntimeBundle()
+        rep = run_setup(interactive=not as_json, config=rt.config)
+        emit_output(rep, as_json, f"Setup done: workspace {rep['workspace']}")
+    except Exception as exc:
+        handle_cli_error(exc, as_json)
+
+
+@app.command("debug-bundle")
+def cmd_debug_bundle(output: Path = typer.Option(Path("debug_bundle.txt"), "--out", help="Output text file"), as_json: bool = JsonOpt) -> None:
+    """Write one redacted text file for pasting into an AI chat."""
+    try:
+        rt = RuntimeBundle()
+        from daddykaido.debug_bundle import write_debug_bundle
+        p = write_debug_bundle(output, config=rt.config, last_error="", log_lines=[])
+        emit_output({"ok": True, "path": str(p)}, as_json, f"Debug bundle at {p} (secrets redacted)")
+    except Exception as exc:
+        handle_cli_error(exc, as_json)
+
+
+@app.command("clean")
+def cmd_clean(dry_run: bool = typer.Option(True, "--dry-run/--yes", help="Preview (dry-run) or actually delete"), as_json: bool = JsonOpt) -> None:
+    """Prune caches, segment cache, library, old snapshots with sizes shown."""
+    try:
+        rt = RuntimeBundle()
+        from daddykaido.clean import scan_clean_targets, clean_targets
+        if dry_run:
+            scanned = scan_clean_targets(rt.config)
+            human = "\n".join(f"  {t['name']}: {t['size_mb']} MB at {t['path']}" for t in scanned)
+            emit_output({"ok": True, "dry_run": True, "targets": scanned}, as_json, f"Dry-run (no deletion):\n{human}")
+        else:
+            res = clean_targets(rt.config, dry_run=False)
+            emit_output({"ok": True, "cleaned": res}, as_json, "Cleaned selected targets.")
+    except Exception as exc:
+        handle_cli_error(exc, as_json)
+
+
+@app.command("agent-manifest")
+def cmd_agent_manifest(as_json: bool = JsonOpt) -> None:
+    """Print versioned machine-readable manifest for any AI agent."""
+    try:
+        from daddykaido.agent.manifest import build_agent_manifest
+        m = build_agent_manifest()
+        emit_output(m, True, json.dumps(m, indent=2))
+    except Exception as exc:
+        handle_cli_error(exc, True)
 
 
 @app.command("hub")

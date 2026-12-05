@@ -1,0 +1,10 @@
+version: "3.8"
+services:
+  daddykaido:
+    build: .
+    ports:
+      - "127.0.0.1:8765:8765"
+    volumes:
+      - ./workspace:/workspace
+    environment:
+      - DADDYKAIDO_WORKSPACE=/workspace

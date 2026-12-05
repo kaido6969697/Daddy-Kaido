@@ -152,4 +152,4 @@ def test_polite_fetcher_sends_user_agent_caches_hits_with_zero_tokens_and_retrie
 
     asyncio.run(_run())
     assert seen_uas and seen_uas[0] == build_user_agent("ops@example.org")
-    assert "DaddyKaido/0.6.0 (contact: ops@example.org)" == seen_uas[0]
+    assert f"DaddyKaido/{__import__('daddykaido').__version__} (contact: ops@example.org)" == seen_uas[0]

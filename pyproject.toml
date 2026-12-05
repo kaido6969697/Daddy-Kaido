@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "daddykaido"
-version = "0.6.0"
-description = "Autonomous, AI-operated open-source video editing engine (Phase 6: Aankhein / Autonomous QA & Critic)"
+version = "0.7.0"
+description = "Autonomous AI video editing engine — final polish + studio (zero telemetry, 100% local-first)"
 readme = "README.md"
 requires-python = ">=3.10"
 license = { text = "MIT" }
@@ -23,6 +23,9 @@ dependencies = [
 ]
 
 [project.optional-dependencies]
+studio = ["fastapi>=0.100.0", "uvicorn>=0.23.0"]
+mcp = ["mcp>=1.0.0"]
+dev = ["pytest>=7.4.0", "ruff>=0.1.0"]
 keyring = ["keyring>=24.0.0"]
 stt = ["faster-whisper>=1.0.0"]
 
@@ -40,3 +43,7 @@ markers = [
     "network: marks tests that call live external HTTP APIs (skipped by default)",
 ]
 addopts = "-m 'not network'"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="manifest" href="/static/manifest.webmanifest">
+<link rel="stylesheet" href="/static/app.css">
+<title>Daddy Kaido Studio</title>
+</head>
+<body>
+<header>
+  <strong>Daddy Kaido Studio</strong>
+  <label><input type="checkbox" id="hinglishToggle"> Hinglish labels</label>
+</header>
+<nav id="tabs">
+  <button data-tab="providers" class="active" aria-label="Providers Hub">Providers Hub</button>
+  <button data-tab="sources" aria-label="Asset Sources">Asset Sources</button>
+  <button data-tab="new" aria-label="New Video">New Video</button>
+  <button data-tab="jobs" aria-label="Jobs">Jobs</button>
+  <button data-tab="projects" aria-label="Projects">Projects</button>
+  <button data-tab="taste" aria-label="Taste">Taste & Channels</button>
+  <button data-tab="doctor" aria-label="Doctor">Doctor</button>
+</nav>
+<main>
+  <section id="tab-providers" class="card">
+    <h2>Providers Hub <span id="baddyLabel" class="badge ok">Yes 🫦 Daddy</span></h2>
+    <p class="log" id="baddyLog">Live Baddy log: waiting…</p>
+    <div id="providersGrid" class="grid"></div>
+    <button class="btn" id="btnSaveOrder">Save priority order (drag cards)</button>
+  </section>
+  <section id="tab-sources" class="card" style="display:none">
+    <h2>Asset Sources</h2>
+    <div id="sourcesList"></div>
+  </section>
+  <section id="tab-new" class="card" style="display:none">
+    <h2>New Video Wizard</h2>
+    <input class="input" id="voicePath" placeholder="Voiceover path (e.g., /workspace/voice.mp3)" aria-label="Voiceover path">
+    <input class="input" id="briefPath" placeholder="Brief (optional)" aria-label="Brief">
+    <select id="qualitySel" aria-label="Quality"><option>draft</option><option selected>balanced</option><option>best</option></select>
+    <label><input type="checkbox" id="privacyMode"> Privacy mode</label>
+    <button class="btn" id="btnMake">Make Video</button>
+    <div id="estimateBox" class="log"></div>
+  </section>
+  <section id="tab-jobs" class="card" style="display:none">
+    <h2>Jobs</h2><div id="jobsList"></div>
+  </section>
+  <section id="tab-projects" class="card" style="display:none">
+    <h2>Projects</h2><div id="projectsList" class="grid"></div>
+  </section>
+  <section id="tab-taste" class="card" style="display:none">
+    <h2>Taste & Channels</h2><div id="tasteBox"></div>
+  </section>
+  <section id="tab-doctor" class="card" style="display:none">
+    <h2>Doctor</h2><div id="doctorBox"></div>
+  </section>
+</main>
+<script type="module" src="/static/js/app.js"></script>
+</body>
+</html>
