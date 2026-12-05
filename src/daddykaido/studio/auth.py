@@ -23,11 +23,19 @@ def verify_token(request: Request, token: str) -> bool:
     hdr = request.headers.get("x-access-token") or request.headers.get("X-Access-Token") or ""
     ck = request.cookies.get("dk_token") or ""
     auth = request.headers.get("authorization") or ""
+    # also accept ?token= query param (printed URL) - set cookie for follow-up requests
+    query_token = request.query_params.get("token") or ""
     if auth.lower().startswith("bearer "):
         auth = auth[7:].strip()
         if auth == token:
             return True
-    return (hdr == token and hdr) or (ck == token and ck)  # type: ignore
+    if hdr == token and hdr:
+        return True
+    if ck == token and ck:
+        return True
+    if query_token == token and query_token:
+        return True
+    return False
 
 
 def check_host_origin(request: Request, allowed_hosts: set[str]) -> tuple[bool, str]:

@@ -64,8 +64,13 @@ def create_app(token: str | None = None, allow_lan: bool = False) -> tuple[FastA
     if static_dir.is_dir():
         app.mount("/static", StaticFiles(directory=str(static_dir)), name="static")
         @app.get("/")
-        def index() -> FileResponse:
-            return FileResponse(str(static_dir / "index.html"))
+        def index(request: Request) -> FileResponse:
+            # set token cookie if query param valid so /static assets pass
+            resp = FileResponse(str(static_dir / "index.html"))
+            qtoken = request.query_params.get("token")
+            if qtoken and qtoken == tok:
+                resp.set_cookie(key="dk_token", value=tok, httponly=True, samesite="strict", path="/")
+            return resp
 
     return app, tok
 
