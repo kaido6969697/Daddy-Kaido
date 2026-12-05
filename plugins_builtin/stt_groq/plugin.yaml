@@ -1,0 +1,15 @@
+name: stt_groq
+version: "0.2.0"
+type: stt
+entry: "plugin.py:create_engine"
+requires: ">=0.2.0"
+description: "Optional free-tier Groq cloud Whisper STT engine (automatically blocked in privacy_mode)."
+params_schema:
+  model_name:
+    type: str
+    default: "whisper-large-v3-turbo"
+    description: "Groq Whisper model ID."
+  privacy_mode:
+    type: bool
+    default: false
+    description: "When true, blocks cloud audio uploads."

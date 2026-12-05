@@ -1,0 +1,7 @@
+name: audio_source_freesound
+version: "0.5.0"
+type: audio
+entry: "plugin.py:describe_audio_source"
+requires: ">=0.5.0"
+description: "Freesound API (DISABLED by default; blocked when monetized=true)."
+params_schema: {}

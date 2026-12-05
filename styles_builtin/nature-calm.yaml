@@ -1,0 +1,23 @@
+name: nature-calm
+description: Organic natural daylight palette with rich greens, gentle camera drifts, and unhurried dissolves.
+palette: ["#1B2A22", "#F4F7F2", "#7AE582", "#E9C46A"]
+fonts: ["Nunito-Bold", "OpenSans-Bold", "DejaVuSans"]
+grade: nature_calm
+color_grade:
+  brightness: 0.02
+  contrast: 1.04
+  saturation: 1.12
+  temperature: 0.05
+motion_style: gentle_drift
+motion_intensity: 0.35
+caption_style: basic_captions
+caption_position: bottom
+transition_set: ["fade_transition", "cut"]
+music_mood: acoustic_ambient
+sfx_density: 0.25
+visual_keywords: ["forest canopy sunlight", "flowing river", "mountain mist", "wildlife close up"]
+shot_type_mix:
+  stock_video: 0.68
+  stock_image: 0.12
+  map: 0.10
+  text_card: 0.10

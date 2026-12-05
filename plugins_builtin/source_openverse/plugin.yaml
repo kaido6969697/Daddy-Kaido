@@ -1,0 +1,7 @@
+name: source_openverse
+version: "0.4.0"
+type: source
+entry: "plugin.py:create_source"
+requires: ">=0.4.0"
+description: "Openverse Creative Commons & Public Domain image search source."
+params_schema: {}

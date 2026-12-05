@@ -1,0 +1,24 @@
+name: history-sepia
+description: Warm archival historical storytelling with parchment tones, classic serif headers, and Ken Burns pans.
+palette: ["#2B2118", "#F4ECD8", "#C89D54", "#8C3B2B"]
+fonts: ["Merriweather-Bold", "LiberationSerif-Bold", "DejaVuSerif-Bold"]
+grade: history_sepia
+color_grade:
+  brightness: 0.01
+  contrast: 1.08
+  saturation: 0.65
+  temperature: 0.18
+motion_style: archival_drift
+motion_intensity: 0.45
+caption_style: basic_captions
+caption_position: bottom
+transition_set: ["fade_transition", "cut"]
+music_mood: orchestral_heritage
+sfx_density: 0.35
+visual_keywords: ["vintage archive", "ancient stone", "parchment map", "museum artifact"]
+shot_type_mix:
+  archive_photo: 0.35
+  map: 0.20
+  stock_video: 0.25
+  quote_card: 0.10
+  text_card: 0.10

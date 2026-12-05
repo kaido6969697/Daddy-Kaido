@@ -1,0 +1,38 @@
+name: zoom_effect
+version: "0.1.0"
+type: effect
+entry: "plugin.py:build_filter"
+requires: ">=0.1.0"
+description: "Dynamic Ken Burns slow push-in or pull-out zoom using FFmpeg zoompan."
+params_schema:
+  start_zoom:
+    type: float
+    default: 1.0
+    min: 1.0
+    max: 3.0
+    description: "Initial zoom factor."
+  end_zoom:
+    type: float
+    default: 1.15
+    min: 1.0
+    max: 3.0
+    description: "Final zoom factor."
+  duration:
+    type: float
+    default: 3.0
+    min: 0.1
+    description: "Clip duration in seconds."
+  fps:
+    type: int
+    default: 30
+    min: 1
+    max: 120
+    description: "Target frame rate."
+  width:
+    type: int
+    default: 1080
+    description: "Output frame width."
+  height:
+    type: int
+    default: 1920
+    description: "Output frame height."

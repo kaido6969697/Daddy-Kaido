@@ -1,0 +1,48 @@
+{
+  "result_count": 3,
+  "results": [
+    {
+      "id": "ov-cc0-01",
+      "title": "Antique Brass Pocket Watch Macro",
+      "foreign_landing_url": "https://example.org/photos/watch-01",
+      "url": "https://example.org/media/watch-01-full.jpg",
+      "thumbnail": "https://example.org/media/watch-01-thumb.jpg",
+      "width": 2560,
+      "height": 1707,
+      "creator": "Elena Visuals",
+      "creator_url": "https://example.org/@elena",
+      "license": "cc0",
+      "license_version": "1.0",
+      "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "tags": [{"name": "watch"}, {"name": "antique"}, {"name": "gears"}]
+    },
+    {
+      "id": "ov-bysa-02",
+      "title": "Old Library Bookshelves",
+      "foreign_landing_url": "https://example.org/photos/library-02",
+      "url": "https://example.org/media/library-02-full.jpg",
+      "thumbnail": "https://example.org/media/library-02-thumb.jpg",
+      "width": 2000,
+      "height": 3000,
+      "creator": "Librarian Photo",
+      "creator_url": "https://example.org/@lib",
+      "license": "by-sa",
+      "license_version": "4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "tags": [{"name": "library"}, {"name": "books"}]
+    },
+    {
+      "id": "ov-nd-03",
+      "title": "No Derivatives Blocked Image",
+      "foreign_landing_url": "https://example.org/photos/nd-03",
+      "url": "https://example.org/media/nd-03.jpg",
+      "width": 1920,
+      "height": 1080,
+      "creator": "Strict Artist",
+      "license": "by-nd",
+      "license_version": "4.0",
+      "license_url": "https://creativecommons.org/licenses/by-nd/4.0/",
+      "tags": [{"name": "blocked"}]
+    }
+  ]
+}

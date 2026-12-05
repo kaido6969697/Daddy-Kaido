@@ -1,0 +1,382 @@
+# Daddy Kaido Built-in LLM Provider Registry
+# Free-tier limits and pricing change frequently. Values in `limits_note` and
+# `models_hint` are approximate community-reported hints ONLY, NEVER guarantees.
+# Always check the provider's official page (`signup_url`) for current terms.
+
+providers:
+  - id: google_ai_studio
+    name: "Google AI Studio (Gemini)"
+    api_style: openai_compatible
+    base_url: "https://generativelanguage.googleapis.com/v1beta/openai/"
+    signup_url: "https://aistudio.google.com/apikey"
+    key_env_var: "GEMINI_API_KEY"
+    requires_card: "false"
+    trains_on_data: "true"
+    local: false
+    capabilities: ["json", "vision", "long_context", "fast"]
+    max_images: 8
+    extra_fields: []
+    models_hint: ["gemini-2.5-flash", "gemini-2.0-flash", "gemini-2.5-pro"]
+    limits_note: "Approximate free tier (RPM/RPD varies by model); free tier may log prompts for product improvement—check Google AI Studio terms."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: groq
+    name: "Groq Cloud"
+    api_style: openai_compatible
+    base_url: "https://api.groq.com/openai/v1"
+    signup_url: "https://console.groq.com/keys"
+    key_env_var: "GROQ_API_KEY"
+    requires_card: "false"
+    trains_on_data: "false"
+    local: false
+    capabilities: ["json", "vision", "fast"]
+    max_images: 5
+    extra_fields: []
+    models_hint: ["llama-3.3-70b-versatile", "meta-llama/llama-4-scout-17b-16e-instruct", "llama-3.1-8b-instant"]
+    limits_note: "Approximate developer free tier with per-minute/day token caps; check console.groq.com for current limits."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: openrouter
+    name: "OpenRouter"
+    api_style: openai_compatible
+    base_url: "https://openrouter.ai/api/v1"
+    signup_url: "https://openrouter.ai/keys"
+    key_env_var: "OPENROUTER_API_KEY"
+    requires_card: "false"
+    trains_on_data: "unknown"
+    local: false
+    capabilities: ["json", "vision"]
+    max_images: 6
+    extra_fields: []
+    models_hint: ["meta-llama/llama-3.3-70b-instruct:free", "qwen/qwen2.5-vl-32b-instruct:free", "qwen/qwen-2.5-72b-instruct:free"]
+    limits_note: "Approximate ':free' model endpoints have daily request caps; data logging depends on upstream provider settings—check openrouter.ai/privacy."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: cerebras
+    name: "Cerebras Inference"
+    api_style: openai_compatible
+    base_url: "https://api.cerebras.ai/v1"
+    signup_url: "https://cloud.cerebras.ai/"
+    key_env_var: "CEREBRAS_API_KEY"
+    requires_card: "false"
+    trains_on_data: "unknown"
+    local: false
+    extra_fields: []
+    models_hint: ["llama-3.3-70b", "llama3.1-8b"]
+    limits_note: "Approximate ultra-fast wafer-scale free tier with daily token limits; check cloud.cerebras.ai for current limits."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: mistral
+    name: "Mistral La Plateforme"
+    api_style: openai_compatible
+    base_url: "https://api.mistral.ai/v1"
+    signup_url: "https://console.mistral.ai/api-keys"
+    key_env_var: "MISTRAL_API_KEY"
+    requires_card: "false"
+    trains_on_data: "true"
+    local: false
+    extra_fields: []
+    models_hint: ["mistral-small-latest", "open-mistral-nemo", "codestral-latest"]
+    limits_note: "Approximate Experiment plan offers free requests (phone verification may be required; free tier trains on data unless opted out on paid plan)—check console.mistral.ai."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: nvidia_nim
+    name: "NVIDIA NIM"
+    api_style: openai_compatible
+    base_url: "https://integrate.api.nvidia.com/v1"
+    signup_url: "https://build.nvidia.com/"
+    key_env_var: "NVIDIA_API_KEY"
+    requires_card: "false"
+    trains_on_data: "false"
+    local: false
+    extra_fields: []
+    models_hint: ["meta/llama-3.3-70b-instruct", "deepseek-ai/deepseek-r1"]
+    limits_note: "Approximate starter credits / rate-limited trial endpoints on build.nvidia.com; verify current quota on provider page."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: github_models
+    name: "GitHub Models"
+    api_style: openai_compatible
+    base_url: "https://models.github.ai/inference"
+    signup_url: "https://github.com/marketplace/models"
+    key_env_var: "GITHUB_TOKEN"
+    requires_card: "false"
+    trains_on_data: "false"
+    local: false
+    capabilities: ["json", "vision"]
+    max_images: 6
+    extra_fields: []
+    models_hint: ["openai/gpt-4o-mini", "meta/Llama-3.3-70B-Instruct", "deepseek/DeepSeek-V3-0324"]
+    limits_note: "Approximate rate-limited prototyping tier tied to GitHub account; check GitHub Models docs for current RPM/RPD caps."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: huggingface
+    name: "Hugging Face Inference Router"
+    api_style: openai_compatible
+    base_url: "https://router.huggingface.co/v1"
+    signup_url: "https://huggingface.co/settings/tokens"
+    key_env_var: "HF_TOKEN"
+    requires_card: "false"
+    trains_on_data: "unknown"
+    local: false
+    extra_fields: []
+    models_hint: ["Qwen/Qwen2.5-72B-Instruct", "meta-llama/Llama-3.3-70B-Instruct"]
+    limits_note: "Approximate monthly free inference credits for HF accounts; check huggingface.co/pricing for current allowance."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: cloudflare_workers_ai
+    name: "Cloudflare Workers AI"
+    api_style: openai_compatible
+    base_url: "https://api.cloudflare.com/client/v4/accounts/{account_id}/ai/v1"
+    signup_url: "https://dash.cloudflare.com/"
+    key_env_var: "CLOUDFLARE_API_TOKEN"
+    requires_card: "false"
+    trains_on_data: "false"
+    local: false
+    extra_fields: ["account_id"]
+    models_hint: ["@cf/meta/llama-3.3-70b-instruct-fp8-fast", "@cf/meta/llama-3.1-8b-instruct"]
+    limits_note: "Approximate daily free Neurons allocation; requires your Cloudflare account_id—check dash.cloudflare.com."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: deepinfra
+    name: "DeepInfra"
+    api_style: openai_compatible
+    base_url: "https://api.deepinfra.com/v1/openai"
+    signup_url: "https://deepinfra.com/dash/api_keys"
+    key_env_var: "DEEPINFRA_API_KEY"
+    requires_card: "unknown"
+    trains_on_data: "false"
+    local: false
+    extra_fields: []
+    models_hint: ["meta-llama/Llama-3.3-70B-Instruct", "Qwen/Qwen2.5-72B-Instruct"]
+    limits_note: "Approximate promotional trial credits may apply; check deepinfra.com/pricing for current terms."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: together
+    name: "Together AI"
+    api_style: openai_compatible
+    base_url: "https://api.together.xyz/v1"
+    signup_url: "https://api.together.xyz/settings/api-keys"
+    key_env_var: "TOGETHER_API_KEY"
+    requires_card: "unknown"
+    trains_on_data: "false"
+    local: false
+    extra_fields: []
+    models_hint: ["meta-llama/Llama-3.3-70B-Instruct-Turbo-Free", "meta-llama/Llama-3.3-70B-Instruct-Turbo"]
+    limits_note: "Approximate free-tier endpoints or signup credits vary; check together.ai/pricing."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: sambanova
+    name: "SambaNova Cloud"
+    api_style: openai_compatible
+    base_url: "https://api.sambanova.ai/v1"
+    signup_url: "https://cloud.sambanova.ai/"
+    key_env_var: "SAMBANOVA_API_KEY"
+    requires_card: "false"
+    trains_on_data: "false"
+    local: false
+    extra_fields: []
+    models_hint: ["Meta-Llama-3.3-70B-Instruct", "DeepSeek-R1-Distill-Llama-70B"]
+    limits_note: "Approximate developer tier with starter credits/rate limits; check cloud.sambanova.ai."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: cohere
+    name: "Cohere"
+    api_style: openai_compatible
+    base_url: "https://api.cohere.ai/compatibility/v1"
+    signup_url: "https://dashboard.cohere.com/api-keys"
+    key_env_var: "COHERE_API_KEY"
+    requires_card: "false"
+    trains_on_data: "true"
+    local: false
+    extra_fields: []
+    models_hint: ["command-r-plus-08-2024", "command-r-08-2024", "command-a-03-2025"]
+    limits_note: "Approximate free Trial key with monthly call cap (non-production); check cohere.com/pricing."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: fireworks
+    name: "Fireworks AI"
+    api_style: openai_compatible
+    base_url: "https://api.fireworks.ai/inference/v1"
+    signup_url: "https://fireworks.ai/account/api-keys"
+    key_env_var: "FIREWORKS_API_KEY"
+    requires_card: "false"
+    trains_on_data: "false"
+    local: false
+    extra_fields: []
+    models_hint: ["accounts/fireworks/models/llama-v3p3-70b-instruct", "accounts/fireworks/models/deepseek-v3"]
+    limits_note: "Approximate starter free credits upon signup; check fireworks.ai/pricing for current balance rules."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: hyperbolic
+    name: "Hyperbolic"
+    api_style: openai_compatible
+    base_url: "https://api.hyperbolic.xyz/v1"
+    signup_url: "https://app.hyperbolic.xyz/"
+    key_env_var: "HYPERBOLIC_API_KEY"
+    requires_card: "false"
+    trains_on_data: "unknown"
+    local: false
+    extra_fields: []
+    models_hint: ["meta-llama/Llama-3.3-70B-Instruct", "Qwen/Qwen2.5-72B-Instruct"]
+    limits_note: "Approximate signup trial credits; check app.hyperbolic.xyz for current terms."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: nebius
+    name: "Nebius AI Studio"
+    api_style: openai_compatible
+    base_url: ""
+    verify: true
+    signup_url: "https://studio.nebius.ai/"
+    key_env_var: "NEBIUS_API_KEY"
+    requires_card: "unknown"
+    trains_on_data: "false"
+    local: false
+    extra_fields: []
+    models_hint: ["meta-llama/Llama-3.3-70B-Instruct"]
+    limits_note: "Verify base_url and current trial credit policy on studio.nebius.ai."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: scaleway
+    name: "Scaleway Generative APIs"
+    api_style: openai_compatible
+    base_url: ""
+    verify: true
+    signup_url: "https://console.scaleway.com/"
+    key_env_var: "SCW_SECRET_KEY"
+    requires_card: "true"
+    trains_on_data: "false"
+    local: false
+    extra_fields: []
+    models_hint: ["llama-3.3-70b-instruct"]
+    limits_note: "Verify EU region base_url and free token allowance on console.scaleway.com."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: novita
+    name: "Novita AI"
+    api_style: openai_compatible
+    base_url: ""
+    verify: true
+    signup_url: "https://novita.ai/"
+    key_env_var: "NOVITA_API_KEY"
+    requires_card: "unknown"
+    trains_on_data: "unknown"
+    local: false
+    extra_fields: []
+    models_hint: ["meta-llama/llama-3.3-70b-instruct"]
+    limits_note: "Verify OpenAI-compatible base_url and current voucher terms on novita.ai."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: siliconflow
+    name: "SiliconFlow"
+    api_style: openai_compatible
+    base_url: ""
+    verify: true
+    signup_url: "https://cloud.siliconflow.cn/"
+    key_env_var: "SILICONFLOW_API_KEY"
+    requires_card: "false"
+    trains_on_data: "unknown"
+    local: false
+    extra_fields: []
+    models_hint: ["Qwen/Qwen2.5-7B-Instruct", "deepseek-ai/DeepSeek-V3"]
+    limits_note: "Verify regional base_url (.cn vs .com) and free model list on SiliconFlow docs."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: zhipu_bigmodel
+    name: "Zhipu BigModel (GLM)"
+    api_style: openai_compatible
+    base_url: ""
+    verify: true
+    signup_url: "https://open.bigmodel.cn/"
+    key_env_var: "ZHIPUAI_API_KEY"
+    requires_card: "false"
+    trains_on_data: "unknown"
+    local: false
+    extra_fields: []
+    models_hint: ["glm-4-flash"]
+    limits_note: "Verify OpenAI-compatible endpoint URL and free flash model terms on open.bigmodel.cn."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: deepseek
+    name: "DeepSeek Platform"
+    api_style: openai_compatible
+    base_url: "https://api.deepseek.com"
+    signup_url: "https://platform.deepseek.com/api_keys"
+    key_env_var: "DEEPSEEK_API_KEY"
+    requires_card: "unknown"
+    trains_on_data: "unknown"
+    local: false
+    extra_fields: []
+    models_hint: ["deepseek-chat", "deepseek-reasoner"]
+    limits_note: "Paid/promotional credits depending on region; check platform.deepseek.com for current pricing."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: ollama
+    name: "Ollama (Local)"
+    api_style: openai_compatible
+    base_url: "http://localhost:11434/v1"
+    signup_url: "https://ollama.com/"
+    key_env_var: "OLLAMA_API_KEY"
+    requires_card: "false"
+    trains_on_data: "false"
+    local: true
+    capabilities: ["json", "vision"]
+    max_images: 4
+    extra_fields: []
+    models_hint: ["llama3.2", "qwen2.5:7b", "mistral"]
+    limits_note: "100% local and unlimited on your own hardware; run 'ollama serve' first."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: lm_studio
+    name: "LM Studio (Local)"
+    api_style: openai_compatible
+    base_url: "http://localhost:1234/v1"
+    signup_url: "https://lmstudio.ai/"
+    key_env_var: "LM_STUDIO_API_KEY"
+    requires_card: "false"
+    trains_on_data: "false"
+    local: true
+    capabilities: ["json", "vision"]
+    max_images: 4
+    extra_fields: []
+    models_hint: ["local-model"]
+    limits_note: "100% local server inside LM Studio Developer tab on port 1234."
+    status: "community-reported"
+    last_verified: ""
+
+  - id: llamacpp
+    name: "llama.cpp Server (Local)"
+    api_style: openai_compatible
+    base_url: "http://localhost:8080/v1"
+    signup_url: "https://github.com/ggml-org/llama.cpp"
+    key_env_var: "LLAMACPP_API_KEY"
+    requires_card: "false"
+    trains_on_data: "false"
+    local: true
+    extra_fields: []
+    models_hint: ["gpt-3.5-turbo"]
+    limits_note: "100% local llama-server on port 8080; zero external network usage."
+    status: "community-reported"
+    last_verified: ""

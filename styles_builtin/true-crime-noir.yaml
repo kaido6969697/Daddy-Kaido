@@ -1,0 +1,24 @@
+name: true-crime-noir
+description: Gritty desaturated noir aesthetic with crimson evidence highlights, slow zooms, and tense restraint.
+palette: ["#0A0A0C", "#E5E5E5", "#D90429", "#4A4E69"]
+fonts: ["Oswald-Bold", "RobotoCondensed-Bold", "DejaVuSans-Bold"]
+grade: true_crime_noir
+color_grade:
+  brightness: -0.06
+  contrast: 1.25
+  saturation: 0.55
+  temperature: -0.06
+motion_style: creeping_push
+motion_intensity: 0.48
+caption_style: basic_captions
+caption_position: bottom
+transition_set: ["cut", "fade_transition"]
+music_mood: dark_ambient_drone
+sfx_density: 0.50
+visual_keywords: ["rainy street night", "flashlight beam", "police tape", "file folder shadow"]
+shot_type_mix:
+  stock_video: 0.42
+  archive_photo: 0.22
+  map: 0.14
+  quote_card: 0.12
+  text_card: 0.10

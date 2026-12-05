@@ -1,0 +1,31 @@
+{
+  "total": 2,
+  "totalHits": 2,
+  "hits": [
+    {
+      "id": 77501,
+      "pageURL": "https://pixabay.com/videos/hourglass-sand-time-clock-77501/",
+      "type": "film",
+      "tags": "hourglass, sand, time, clock, patience",
+      "duration": 8,
+      "user_id": 8821,
+      "user": "KiranCinema",
+      "videos": {
+        "large": {
+          "url": "https://cdn.pixabay.com/video/77501/large.mp4",
+          "width": 1920,
+          "height": 1080,
+          "size": 6100000,
+          "thumbnail": "https://cdn.pixabay.com/video/77501/thumb_large.jpg"
+        },
+        "medium": {
+          "url": "https://cdn.pixabay.com/video/77501/medium.mp4",
+          "width": 1280,
+          "height": 720,
+          "size": 2900000,
+          "thumbnail": "https://cdn.pixabay.com/video/77501/thumb_med.jpg"
+        }
+      }
+    }
+  ]
+}

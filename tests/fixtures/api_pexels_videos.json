@@ -1,0 +1,80 @@
+{
+  "videos": [
+    {
+      "id": 9101,
+      "width": 1080,
+      "height": 1920,
+      "duration": 9,
+      "url": "https://www.pexels.com/video/gold-bullion-bars-inside-vault-9101/",
+      "image": "https://images.pexels.com/videos/9101/thumb.jpg",
+      "user": {
+        "id": 441,
+        "name": "Aarav Lens",
+        "url": "https://www.pexels.com/@aaravlens"
+      },
+      "video_files": [
+        {
+          "id": 19001,
+          "quality": "hd",
+          "file_type": "video/mp4",
+          "width": 1080,
+          "height": 1920,
+          "fps": 30.0,
+          "size": 4200000,
+          "link": "https://videos.pexels.com/video-files/9101/hd_1080_1920_30fps.mp4"
+        },
+        {
+          "id": 19002,
+          "quality": "uhd",
+          "file_type": "video/mp4",
+          "width": 2160,
+          "height": 3840,
+          "fps": 60.0,
+          "size": 28500000,
+          "link": "https://videos.pexels.com/video-files/9101/uhd_2160_3840_60fps.mp4"
+        },
+        {
+          "id": 19003,
+          "quality": "sd",
+          "file_type": "video/mp4",
+          "width": 540,
+          "height": 960,
+          "fps": 30.0,
+          "size": 1100000,
+          "link": "https://videos.pexels.com/video-files/9101/sd_540_960_30fps.mp4"
+        }
+      ],
+      "video_pictures": [
+        {
+          "id": 1,
+          "picture": "https://images.pexels.com/videos/9101/pic1.jpg"
+        }
+      ]
+    },
+    {
+      "id": 9102,
+      "width": 1920,
+      "height": 1080,
+      "duration": 12,
+      "url": "https://www.pexels.com/video/stock-market-candlestick-screen-9102/",
+      "image": "https://images.pexels.com/videos/9102/thumb.jpg",
+      "user": {
+        "id": 442,
+        "name": "Mira Frames",
+        "url": "https://www.pexels.com/@miraframes"
+      },
+      "video_files": [
+        {
+          "id": 19010,
+          "quality": "hd",
+          "file_type": "video/mp4",
+          "width": 1920,
+          "height": 1080,
+          "fps": 29.97,
+          "size": 5800000,
+          "link": "https://videos.pexels.com/video-files/9102/hd_1920_1080.mp4"
+        }
+      ]
+    }
+  ]
+}

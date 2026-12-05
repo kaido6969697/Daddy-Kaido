@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "engine_used": "fake",
+  "model_used": "small",
+  "audio": {
+    "source_path": "en_finance_vo.wav",
+    "analysis_wav_path": "en_finance_vo_16k.wav",
+    "duration": 9.0,
+    "sample_rate": 16000,
+    "channels": 1,
+    "integrated_lufs": -18.5,
+    "peak_db": -2.1,
+    "clipping_detected": false,
+    "noise_floor_db": -62.0
+  },
+  "language": {
+    "detected_language": "en",
+    "confidence": 0.99,
+    "output_script": "as_asr",
+    "segment_languages": [{"start": 0.0, "end": 9.0, "language": "en", "confidence": 0.99}]
+  },
+  "words": [
+    {"id": "w_01", "text": "90%", "start": 0.05, "end": 0.45, "confidence": 0.98, "source": "script", "energy_db": -16.0, "pitch_hz": 195.0, "pitch_delta": 25.0, "emphasis": 0.88, "is_filler": false, "pause_before": 0.05, "pause_after": 0.04},
+    {"id": "w_02", "text": "of", "start": 0.49, "end": 0.65, "confidence": 0.99, "source": "script", "energy_db": -22.0, "pitch_hz": 165.0, "pitch_delta": -5.0, "emphasis": 0.25, "is_filler": false, "pause_before": 0.04, "pause_after": 0.03},
+    {"id": "w_03", "text": "savers", "start": 0.68, "end": 1.15, "confidence": 0.97, "source": "script", "energy_db": -18.0, "pitch_hz": 180.0, "pitch_delta": 10.0, "emphasis": 0.74, "is_filler": false, "pause_before": 0.03, "pause_after": 0.05},
+    {"id": "w_04", "text": "lose", "start": 1.20, "end": 1.48, "confidence": 0.98, "source": "script", "energy_db": -17.5, "pitch_hz": 185.0, "pitch_delta": 15.0, "emphasis": 0.72, "is_filler": false, "pause_before": 0.05, "pause_after": 0.03},
+    {"id": "w_05", "text": "wealth.", "start": 1.51, "end": 1.80, "confidence": 0.98, "source": "script", "energy_db": -17.0, "pitch_hz": 190.0, "pitch_delta": 20.0, "emphasis": 0.81, "is_filler": false, "pause_before": 0.03, "pause_after": 0.40},
+    {"id": "w_06", "text": "Inflation", "start": 2.20, "end": 2.85, "confidence": 0.99, "source": "script", "energy_db": -16.5, "pitch_hz": 188.0, "pitch_delta": 18.0, "emphasis": 0.79, "is_filler": false, "pause_before": 0.40, "pause_after": 0.05},
+    {"id": "w_07", "text": "melts", "start": 2.90, "end": 3.35, "confidence": 0.96, "source": "script", "energy_db": -19.0, "pitch_hz": 175.0, "pitch_delta": 5.0, "emphasis": 0.62, "is_filler": false, "pause_before": 0.05, "pause_after": 0.05},
+    {"id": "w_08", "text": "idle", "start": 3.40, "end": 3.80, "confidence": 0.97, "source": "script", "energy_db": -20.0, "pitch_hz": 170.0, "pitch_delta": 0.0, "emphasis": 0.45, "is_filler": false, "pause_before": 0.05, "pause_after": 0.05},
+    {"id": "w_09", "text": "cash", "start": 3.85, "end": 4.30, "confidence": 0.99, "source": "script", "energy_db": -17.2, "pitch_hz": 184.0, "pitch_delta": 14.0, "emphasis": 0.76, "is_filler": false, "pause_before": 0.05, "pause_after": 0.50},
+    {"id": "w_10", "text": "In", "start": 4.80, "end": 5.05, "confidence": 0.99, "source": "script", "energy_db": -21.0, "pitch_hz": 168.0, "pitch_delta": -2.0, "emphasis": 0.30, "is_filler": false, "pause_before": 0.50, "pause_after": 0.04},
+    {"id": "w_11", "text": "London", "start": 5.09, "end": 5.65, "confidence": 0.98, "source": "script", "energy_db": -18.2, "pitch_hz": 178.0, "pitch_delta": 8.0, "emphasis": 0.68, "is_filler": false, "pause_before": 0.04, "pause_after": 0.05},
+    {"id": "w_12", "text": "gold", "start": 5.70, "end": 6.20, "confidence": 0.98, "source": "script", "energy_db": -16.8, "pitch_hz": 192.0, "pitch_delta": 22.0, "emphasis": 0.84, "is_filler": false, "pause_before": 0.05, "pause_after": 0.05},
+    {"id": "w_13", "text": "preserved", "start": 6.25, "end": 6.95, "confidence": 0.97, "source": "script", "energy_db": -19.0, "pitch_hz": 174.0, "pitch_delta": 4.0, "emphasis": 0.58, "is_filler": false, "pause_before": 0.05, "pause_after": 0.05},
+    {"id": "w_14", "text": "purchasing", "start": 7.00, "end": 7.75, "confidence": 0.97, "source": "script", "energy_db": -19.5, "pitch_hz": 172.0, "pitch_delta": 2.0, "emphasis": 0.55, "is_filler": false, "pause_before": 0.05, "pause_after": 0.05},
+    {"id": "w_15", "text": "power.", "start": 7.80, "end": 8.65, "confidence": 0.99, "source": "script", "energy_db": -17.5, "pitch_hz": 182.0, "pitch_delta": 12.0, "emphasis": 0.75, "is_filler": false, "pause_before": 0.05, "pause_after": 0.35}
+  ],
+  "sentences": [
+    {"id": "sent_1", "text": "90% of savers lose wealth.", "start": 0.05, "end": 1.80, "word_ids": ["w_01", "w_02", "w_03", "w_04", "w_05"], "wpm": 171.4, "emphasis_peak": 0.88},
+    {"id": "sent_2", "text": "Inflation melts idle cash", "start": 2.20, "end": 4.30, "word_ids": ["w_06", "w_07", "w_08", "w_09"], "wpm": 114.3, "emphasis_peak": 0.79},
+    {"id": "sent_3", "text": "In London gold preserved purchasing power.", "start": 4.80, "end": 8.65, "word_ids": ["w_10", "w_11", "w_12", "w_13", "w_14", "w_15"], "wpm": 93.5, "emphasis_peak": 0.84}
+  ],
+  "beats": [
+    {"id": "beat_1", "start": 0.05, "end": 1.80, "sentence_ids": ["sent_1"], "label": "hook", "intensity": 0.85},
+    {"id": "beat_2", "start": 2.20, "end": 4.30, "sentence_ids": ["sent_2"], "label": "setup", "intensity": 0.72},
+    {"id": "beat_3", "start": 4.80, "end": 8.65, "sentence_ids": ["sent_3"], "label": "payoff", "intensity": 0.78}
+  ],
+  "sections": [
+    {"id": "sec_1", "start": 0.05, "end": 4.30, "beat_ids": ["beat_1", "beat_2"]},
+    {"id": "sec_2", "start": 4.80, "end": 8.65, "beat_ids": ["beat_3"]}
+  ],
+  "cut_candidates": [
+    {"time": 1.80, "score": 0.95, "reasons": ["sentence_end", "breath"], "min_hold": 1.2, "max_hold": 3.5},
+    {"time": 4.30, "score": 0.92, "reasons": ["sentence_end", "breath", "topic_shift"], "min_hold": 1.4, "max_hold": 4.0},
+    {"time": 6.95, "score": 0.70, "reasons": ["emphasis_drop"], "min_hold": 1.4, "max_hold": 4.0},
+    {"time": 9.00, "score": 0.88, "reasons": ["sentence_end"], "min_hold": 1.2, "max_hold": 4.0}
+  ],
+  "stats": {
+    "average_wpm": 120.0,
+    "speech_ratio": 0.81,
+    "pause_histogram": {"micro": 11, "short": 0, "natural": 3, "long": 0}
+  },
+  "alignment": {"used_script": true, "percent_matched": 100.0, "matched_words": 15, "interpolated_words": 0, "extra_asr_words": 0, "uncertain_spans": []},
+  "cleanup_plan": [],
+  "time_map": {"original_duration": 9.0, "cleaned_duration": 9.0, "segments": []},
+  "warnings": []
+}

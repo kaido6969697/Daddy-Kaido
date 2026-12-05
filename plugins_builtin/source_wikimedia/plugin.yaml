@@ -1,0 +1,7 @@
+name: source_wikimedia
+version: "0.4.0"
+type: source
+entry: "plugin.py:create_source"
+requires: ">=0.4.0"
+description: "Wikimedia Commons File-namespace API source with extmetadata license & author verification."
+params_schema: {}

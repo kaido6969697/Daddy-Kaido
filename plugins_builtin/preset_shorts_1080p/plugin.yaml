@@ -1,0 +1,7 @@
+name: preset_shorts_1080p
+version: "0.5.0"
+type: export_preset
+entry: "plugin.py:get_preset"
+requires: ">=0.5.0"
+description: "Vertical 1080x1920 30fps H.264 High yuv420p CRF 19 +faststart, AAC 192k, -14 LUFS."
+params_schema: {}

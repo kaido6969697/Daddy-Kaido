@@ -1,0 +1,19 @@
+name: stt_whisper_cpp
+version: "0.2.0"
+type: stt
+entry: "plugin.py:create_engine"
+requires: ">=0.2.0"
+description: "Offline whisper.cpp subprocess speech-to-text engine for Termux and low-RAM devices."
+params_schema:
+  model_name:
+    type: str
+    default: "small"
+    description: "GGML model size (tiny, base, small, medium, large-v3)."
+  models_dir:
+    type: str
+    default: "~/.daddykaido/models"
+    description: "Directory containing ggml-<model>.bin."
+  whisper_cpp_bin:
+    type: str
+    default: "whisper-cli"
+    description: "Executable name or path for whisper.cpp."

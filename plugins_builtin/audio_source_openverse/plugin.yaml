@@ -1,0 +1,7 @@
+name: audio_source_openverse
+version: "0.5.0"
+type: audio
+entry: "plugin.py:describe_audio_source"
+requires: ">=0.5.0"
+description: "Openverse Audio API filtered strictly to CC0 and CC-BY."
+params_schema: {}

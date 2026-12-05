@@ -1,0 +1,12 @@
+name: transition_slide_right
+version: "0.5.0"
+type: transition
+entry: "plugin.py:resolve_transition"
+requires: ">=0.5.0"
+description: "Directional slide-right xfade."
+params_schema:
+  duration:
+    type: float
+    default: 0.22
+    min: 0.10
+    max: 0.80

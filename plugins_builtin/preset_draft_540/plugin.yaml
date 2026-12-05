@@ -1,0 +1,7 @@
+name: preset_draft_540
+version: "0.5.0"
+type: export_preset
+entry: "plugin.py:get_preset"
+requires: ">=0.5.0"
+description: "Fast 540x960 ultrafast H.264 CRF 28 iteration draft render."
+params_schema: {}

@@ -1,0 +1,7 @@
+name: caption_bold_pop
+version: "0.5.0"
+type: caption_style
+entry: "plugin.py:get_caption_style"
+requires: ">=0.5.0"
+description: "High-impact short-form bold pop captions with active-word gold accent."
+params_schema: {}

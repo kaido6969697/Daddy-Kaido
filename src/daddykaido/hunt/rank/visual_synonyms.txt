@@ -1,0 +1,25 @@
+# Built-in visual synonym sets for BM25-style query expansion in Phase 4 Asset Hunter
+money = cash, currency, coins, wealth, banknotes, finance
+gold = bullion, ingot, treasure, gilded, vault
+inflation = melting, shrinking, rising, price, cost
+bank = vault, institution, treasury, columns, finance
+stock = chart, trading, candlestick, market, exchange
+time = clock, hourglass, watch, sand, gears, timelapse
+ancient = historic, ruins, stone, antique, heritage, classical
+war = battle, fortress, soldiers, armor, siege, conflict
+space = cosmos, galaxy, stars, nebula, orbit, universe
+earth = planet, globe, horizon, atmosphere, satellite
+science = laboratory, microscope, experiment, beaker, research
+brain = neural, synapse, mind, network, thinking
+code = programming, software, developer, terminal, keyboard, laptop
+server = datacenter, cloud, hardware, racks, network
+chip = microchip, silicon, processor, circuit, pcb
+crime = detective, noir, evidence, forensic, mystery, investigation
+law = gavel, courtroom, justice, judge, verdict
+runner = sprint, athlete, jogging, training, track
+mountain = summit, peak, alpine, climb, ridge
+ocean = sea, waves, coast, tide, water
+forest = trees, woods, pine, canopy, nature
+city = urban, skyline, downtown, buildings, street, aerial
+crowd = commuters, pedestrians, people, busy, crosswalk
+car = traffic, highway, road, headlights, transport

@@ -1,0 +1,24 @@
+name: kids-bright
+description: Playful high-key educational palette with vibrant primary colors, friendly rounded type, and lively motion.
+palette: ["#1E1B4B", "#FFFFFF", "#FFBE0B", "#FF006E"]
+fonts: ["Fredoka-Bold", "Nunito-ExtraBold", "DejaVuSans-Bold"]
+grade: kids_bright
+color_grade:
+  brightness: 0.06
+  contrast: 1.05
+  saturation: 1.32
+  temperature: 0.08
+motion_style: bouncy_playful
+motion_intensity: 0.75
+caption_style: basic_captions
+caption_position: center
+transition_set: ["cut", "fade_transition"]
+music_mood: upbeat_curious_marimba
+sfx_density: 0.70
+visual_keywords: ["colorful science experiment", "bright classroom", "magnifying glass nature", "spinning globe"]
+shot_type_mix:
+  stock_video: 0.48
+  icon_scene: 0.20
+  simple_diagram: 0.14
+  number_counter: 0.10
+  text_card: 0.08

@@ -1,0 +1,7 @@
+name: audio_source_local_pack
+version: "0.5.0"
+type: audio
+entry: "plugin.py:describe_audio_source"
+requires: ">=0.5.0"
+description: "User local audio folder with mandatory .license.json sidecar verification."
+params_schema: {}

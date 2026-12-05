@@ -1,0 +1,7 @@
+name: preset_youtube_4k
+version: "0.5.0"
+type: export_preset
+entry: "plugin.py:get_preset"
+requires: ">=0.5.0"
+description: "UHD 3840x2160 30fps H.264/HEVC CRF 18 +faststart, AAC 256k, -14 LUFS."
+params_schema: {}

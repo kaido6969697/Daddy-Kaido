@@ -1,0 +1,48 @@
+{
+  "collection": {
+    "version": "1.0",
+    "items": [
+      {
+        "href": "https://images-assets.nasa.gov/video/NHQ_2022_Earth_Orbit/collection.json",
+        "data": [
+          {
+            "center": "HQ",
+            "title": "Blue Planet Earth from Orbit",
+            "nasa_id": "NHQ_2022_Earth_Orbit",
+            "media_type": "video",
+            "keywords": ["earth", "orbit", "planet", "space"],
+            "description": "High definition orbital view of planet Earth horizon."
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/video/NHQ_2022_Earth_Orbit/NHQ_2022_Earth_Orbit~thumb.jpg",
+            "rel": "preview",
+            "render": "image"
+          }
+        ]
+      },
+      {
+        "href": "https://images-assets.nasa.gov/image/PIA99999/collection.json",
+        "data": [
+          {
+            "center": "JPL",
+            "title": "Spiral Galaxy Deep Field",
+            "nasa_id": "PIA99999",
+            "media_type": "image",
+            "secondary_creator": "ESA / Third-Party Observatory Consortium",
+            "keywords": ["galaxy", "cosmos", "nebula"],
+            "description": "Deep space spiral galaxy observation."
+          }
+        ],
+        "links": [
+          {
+            "href": "https://images-assets.nasa.gov/image/PIA99999/PIA99999~medium.jpg",
+            "rel": "preview",
+            "render": "image"
+          }
+        ]
+      }
+    ]
+  }
+}

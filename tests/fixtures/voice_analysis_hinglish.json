@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "engine_used": "fake",
+  "model_used": "small",
+  "audio": {
+    "source_path": "hinglish_vo.wav",
+    "analysis_wav_path": "hinglish_vo_16k.wav",
+    "duration": 9.2,
+    "sample_rate": 16000,
+    "channels": 1,
+    "integrated_lufs": -17.8,
+    "peak_db": -1.9,
+    "clipping_detected": false,
+    "noise_floor_db": -60.0
+  },
+  "language": {
+    "detected_language": "hi",
+    "confidence": 0.96,
+    "output_script": "roman",
+    "segment_languages": [{"start": 0.0, "end": 9.2, "language": "hi", "confidence": 0.96}]
+  },
+  "words": [
+    {"id": "hw_01", "text": "Doston", "start": 0.05, "end": 0.42, "confidence": 0.96, "source": "script", "energy_db": -18.0, "pitch_hz": 175.0, "pitch_delta": 5.0, "emphasis": 0.55, "is_filler": false, "pause_before": 0.05, "pause_after": 0.03},
+    {"id": "hw_02", "text": "kyun", "start": 0.45, "end": 0.72, "confidence": 0.97, "source": "script", "energy_db": -17.0, "pitch_hz": 188.0, "pitch_delta": 18.0, "emphasis": 0.76, "is_filler": false, "pause_before": 0.03, "pause_after": 0.03},
+    {"id": "hw_03", "text": "95%", "start": 0.75, "end": 1.15, "confidence": 0.98, "source": "script", "energy_db": -15.5, "pitch_hz": 205.0, "pitch_delta": 35.0, "emphasis": 0.91, "is_filler": false, "pause_before": 0.03, "pause_after": 0.04},
+    {"id": "hw_04", "text": "waqt", "start": 1.19, "end": 1.50, "confidence": 0.96, "source": "script", "energy_db": -16.8, "pitch_hz": 190.0, "pitch_delta": 20.0, "emphasis": 0.80, "is_filler": false, "pause_before": 0.04, "pause_after": 0.03},
+    {"id": "hw_05", "text": "barbad", "start": 1.53, "end": 1.85, "confidence": 0.95, "source": "script", "energy_db": -17.2, "pitch_hz": 184.0, "pitch_delta": 14.0, "emphasis": 0.74, "is_filler": false, "pause_before": 0.03, "pause_after": 0.40},
+    {"id": "hw_06", "text": "Asli", "start": 2.25, "end": 2.65, "confidence": 0.97, "source": "script", "energy_db": -18.0, "pitch_hz": 180.0, "pitch_delta": 10.0, "emphasis": 0.68, "is_filler": false, "pause_before": 0.40, "pause_after": 0.04},
+    {"id": "hw_07", "text": "paisa", "start": 2.69, "end": 3.20, "confidence": 0.98, "source": "script", "energy_db": -16.0, "pitch_hz": 196.0, "pitch_delta": 26.0, "emphasis": 0.86, "is_filler": false, "pause_before": 0.04, "pause_after": 0.04},
+    {"id": "hw_08", "text": "mehnat", "start": 3.24, "end": 3.85, "confidence": 0.97, "source": "script", "energy_db": -16.5, "pitch_hz": 192.0, "pitch_delta": 22.0, "emphasis": 0.82, "is_filler": false, "pause_before": 0.04, "pause_after": 0.05},
+    {"id": "hw_09", "text": "mangta", "start": 3.90, "end": 4.45, "confidence": 0.96, "source": "script", "energy_db": -18.5, "pitch_hz": 176.0, "pitch_delta": 6.0, "emphasis": 0.60, "is_filler": false, "pause_before": 0.05, "pause_after": 0.55},
+    {"id": "hw_10", "text": "Bharat", "start": 5.00, "end": 5.60, "confidence": 0.98, "source": "script", "energy_db": -17.0, "pitch_hz": 186.0, "pitch_delta": 16.0, "emphasis": 0.78, "is_filler": false, "pause_before": 0.55, "pause_after": 0.05},
+    {"id": "hw_11", "text": "mein", "start": 5.65, "end": 5.95, "confidence": 0.98, "source": "script", "energy_db": -20.0, "pitch_hz": 168.0, "pitch_delta": -2.0, "emphasis": 0.32, "is_filler": false, "pause_before": 0.05, "pause_after": 0.05},
+    {"id": "hw_12", "text": "kitaab", "start": 6.00, "end": 6.65, "confidence": 0.97, "source": "script", "energy_db": -17.5, "pitch_hz": 182.0, "pitch_delta": 12.0, "emphasis": 0.75, "is_filler": false, "pause_before": 0.05, "pause_after": 0.05},
+    {"id": "hw_13", "text": "soch", "start": 6.70, "end": 7.35, "confidence": 0.97, "source": "script", "energy_db": -17.2, "pitch_hz": 185.0, "pitch_delta": 15.0, "emphasis": 0.77, "is_filler": false, "pause_before": 0.05, "pause_after": 0.05},
+    {"id": "hw_14", "text": "badalti", "start": 7.40, "end": 8.15, "confidence": 0.96, "source": "script", "energy_db": -18.5, "pitch_hz": 175.0, "pitch_delta": 5.0, "emphasis": 0.58, "is_filler": false, "pause_before": 0.05, "pause_after": 0.05},
+    {"id": "hw_15", "text": "hai.", "start": 8.20, "end": 8.85, "confidence": 0.99, "source": "script", "energy_db": -19.0, "pitch_hz": 170.0, "pitch_delta": 0.0, "emphasis": 0.45, "is_filler": false, "pause_before": 0.05, "pause_after": 0.35}
+  ],
+  "sentences": [
+    {"id": "hs_1", "text": "Doston kyun 95% waqt barbad", "start": 0.05, "end": 1.85, "word_ids": ["hw_01", "hw_02", "hw_03", "hw_04", "hw_05"], "wpm": 166.7, "emphasis_peak": 0.91},
+    {"id": "hs_2", "text": "Asli paisa mehnat mangta", "start": 2.25, "end": 4.45, "word_ids": ["hw_06", "hw_07", "hw_08", "hw_09"], "wpm": 109.1, "emphasis_peak": 0.86},
+    {"id": "hs_3", "text": "Bharat mein kitaab soch badalti hai.", "start": 5.00, "end": 8.85, "word_ids": ["hw_10", "hw_11", "hw_12", "hw_13", "hw_14", "hw_15"], "wpm": 93.5, "emphasis_peak": 0.78}
+  ],
+  "beats": [
+    {"id": "hb_1", "start": 0.05, "end": 1.85, "sentence_ids": ["hs_1"], "label": "hook", "intensity": 0.88},
+    {"id": "hb_2", "start": 2.25, "end": 4.45, "sentence_ids": ["hs_2"], "label": "build", "intensity": 0.78},
+    {"id": "hb_3", "start": 5.00, "end": 8.85, "sentence_ids": ["hs_3"], "label": "payoff", "intensity": 0.74}
+  ],
+  "sections": [
+    {"id": "hsec_1", "start": 0.05, "end": 4.45, "beat_ids": ["hb_1", "hb_2"]},
+    {"id": "hsec_2", "start": 5.00, "end": 8.85, "beat_ids": ["hb_3"]}
+  ],
+  "cut_candidates": [
+    {"time": 1.85, "score": 0.94, "reasons": ["sentence_end", "breath"], "min_hold": 1.2, "max_hold": 3.5},
+    {"time": 4.45, "score": 0.91, "reasons": ["sentence_end", "breath", "topic_shift"], "min_hold": 1.4, "max_hold": 4.0},
+    {"time": 7.35, "score": 0.68, "reasons": ["emphasis_drop"], "min_hold": 1.4, "max_hold": 4.0},
+    {"time": 9.20, "score": 0.88, "reasons": ["sentence_end"], "min_hold": 1.2, "max_hold": 4.0}
+  ],
+  "stats": {
+    "average_wpm": 115.0,
+    "speech_ratio": 0.80,
+    "pause_histogram": {"micro": 11, "short": 0, "natural": 3, "long": 0}
+  },
+  "alignment": {"used_script": true, "percent_matched": 100.0, "matched_words": 15, "interpolated_words": 0, "extra_asr_words": 0, "uncertain_spans": []},
+  "cleanup_plan": [],
+  "time_map": {"original_duration": 9.2, "cleaned_duration": 9.2, "segments": []},
+  "warnings": []
+}

@@ -1,0 +1,7 @@
+name: source_internet_archive
+version: "0.4.0"
+type: source
+entry: "plugin.py:create_source"
+requires: ">=0.4.0"
+description: "Internet Archive source (OFF by default; restricted to explicit Public Domain & CC0 items)."
+params_schema: {}

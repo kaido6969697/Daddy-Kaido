@@ -1,0 +1,7 @@
+name: audio_source_procedural
+version: "0.5.0"
+type: audio
+entry: "plugin.py:describe_audio_source"
+requires: ">=0.5.0"
+description: "Deterministic numpy+wave CC0 procedural SFX & mood beds (100% offline)."
+params_schema: {}

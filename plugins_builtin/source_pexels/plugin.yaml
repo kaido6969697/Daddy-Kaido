@@ -1,0 +1,11 @@
+name: source_pexels
+version: "0.4.0"
+type: source
+entry: "plugin.py:create_source"
+requires: ">=0.4.0"
+description: "Official Pexels Videos & Photos API source (200 req/hr, 20k/mo, free Pexels License)."
+params_schema:
+  credit_pexels:
+    type: bool
+    default: true
+    description: "Include polite Pexels credit line in generated credits.txt."

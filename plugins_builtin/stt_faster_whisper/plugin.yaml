@@ -1,0 +1,15 @@
+name: stt_faster_whisper
+version: "0.2.0"
+type: stt
+entry: "plugin.py:create_engine"
+requires: ">=0.2.0"
+description: "Offline faster-whisper speech-to-text engine with word timestamps and VAD."
+params_schema:
+  model_name:
+    type: str
+    default: "small"
+    description: "Whisper model size (tiny, base, small, medium, large-v3)."
+  models_dir:
+    type: str
+    default: "~/.daddykaido/models"
+    description: "Local directory storing downloaded CTranslate2 models."

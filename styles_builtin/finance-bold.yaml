@@ -1,0 +1,24 @@
+name: finance-bold
+description: High-authority emerald, gold, and obsidian market explainer style built around fast stats and proof counters.
+palette: ["#0B1310", "#FFFFFF", "#10B981", "#F59E0B"]
+fonts: ["Inter-ExtraBold", "Roboto-Bold", "DejaVuSans-Bold"]
+grade: finance_bold
+color_grade:
+  brightness: 0.00
+  contrast: 1.16
+  saturation: 1.04
+  temperature: 0.00
+motion_style: dynamic
+motion_intensity: 0.72
+caption_style: basic_captions
+caption_position: center
+transition_set: ["cut"]
+music_mood: focused_driving_beat
+sfx_density: 0.60
+visual_keywords: ["financial district aerial", "crisp banknotes", "gold bullion", "stock chart terminal"]
+shot_type_mix:
+  stock_video: 0.44
+  number_counter: 0.24
+  simple_diagram: 0.12
+  text_card: 0.12
+  icon_scene: 0.08

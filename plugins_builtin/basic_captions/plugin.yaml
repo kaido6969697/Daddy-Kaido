@@ -1,0 +1,43 @@
+name: basic_captions
+version: "0.1.0"
+type: caption_style
+entry: "plugin.py:build_filter"
+requires: ">=0.1.0"
+description: "High-contrast centered drawtext caption overlay for FFmpeg."
+params_schema:
+  text:
+    type: str
+    default: ""
+    description: "Caption text to render."
+  start:
+    type: float
+    default: 0.0
+    min: 0.0
+    description: "Start time in seconds."
+  end:
+    type: float
+    default: 2.0
+    min: 0.05
+    description: "End time in seconds."
+  fontsize:
+    type: int
+    default: 68
+    min: 14
+    max: 200
+    description: "Font size in pixels (68px recommended for 1080x1920)."
+  fontcolor:
+    type: str
+    default: "white"
+    description: "Primary fill color."
+  borderw:
+    type: int
+    default: 4
+    min: 0
+    max: 20
+    description: "Stroke outline thickness in pixels."
+  y_ratio:
+    type: float
+    default: 0.72
+    min: 0.1
+    max: 0.9
+    description: "Vertical position ratio within safe zone."

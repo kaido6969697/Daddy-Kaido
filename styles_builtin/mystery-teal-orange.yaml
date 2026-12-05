@@ -1,0 +1,24 @@
+name: mystery-teal-orange
+description: Blockbuster teal-and-orange suspense grade with atmospheric contrast, mystery pacing, and sharp reveals.
+palette: ["#081C24", "#F8F9FA", "#FF6B35", "#00BBF9"]
+fonts: ["Montserrat-Bold", "Oswald-Bold", "DejaVuSans-Bold"]
+grade: mystery_teal_orange
+color_grade:
+  brightness: -0.03
+  contrast: 1.20
+  saturation: 1.10
+  temperature: -0.04
+motion_style: suspense_push
+motion_intensity: 0.64
+caption_style: basic_captions
+caption_position: center
+transition_set: ["cut", "fade_transition"]
+music_mood: mysterious_cinematic_pulse
+sfx_density: 0.55
+visual_keywords: ["foggy lantern night", "ancient locked door", "teal shadow corridor", "glowing artifact"]
+shot_type_mix:
+  stock_video: 0.48
+  archive_photo: 0.16
+  map: 0.12
+  text_card: 0.14
+  abstract_loop: 0.10

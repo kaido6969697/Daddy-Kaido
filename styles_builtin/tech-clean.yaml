@@ -1,0 +1,24 @@
+name: tech-clean
+description: Minimalist daylight technology & product breakdown look with slate neutrals, crisp UI cards, and diagrams.
+palette: ["#0F172A", "#F8FAFC", "#38BDF8", "#22C55E"]
+fonts: ["Inter-Bold", "JetBrainsMono-Bold", "DejaVuSans-Bold"]
+grade: tech_clean
+color_grade:
+  brightness: 0.03
+  contrast: 1.06
+  saturation: 1.02
+  temperature: -0.03
+motion_style: crisp_snappy
+motion_intensity: 0.62
+caption_style: basic_captions
+caption_position: center
+transition_set: ["cut"]
+music_mood: minimal_electronic
+sfx_density: 0.48
+visual_keywords: ["clean workspace", "hardware close up", "server rack", "modern desk"]
+shot_type_mix:
+  stock_video: 0.48
+  simple_diagram: 0.18
+  icon_scene: 0.12
+  number_counter: 0.12
+  text_card: 0.10

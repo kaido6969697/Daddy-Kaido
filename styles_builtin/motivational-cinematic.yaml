@@ -1,0 +1,23 @@
+name: motivational-cinematic
+description: Warm golden-hour athletic & mindset cinema with dynamic push-ins and bold impact captions.
+palette: ["#121212", "#FFFFFF", "#FF9F1C", "#E71D36"]
+fonts: ["Montserrat-ExtraBold", "Oswald-Bold", "DejaVuSans-Bold"]
+grade: motivational_cinematic
+color_grade:
+  brightness: -0.02
+  contrast: 1.22
+  saturation: 1.08
+  temperature: 0.10
+motion_style: dynamic
+motion_intensity: 0.78
+caption_style: basic_captions
+caption_position: center
+transition_set: ["cut"]
+music_mood: epic_rising_strings
+sfx_density: 0.65
+visual_keywords: ["sunrise silhouette", "athlete training", "cinematic golden hour", "intense focus"]
+shot_type_mix:
+  stock_video: 0.62
+  quote_card: 0.15
+  text_card: 0.13
+  stock_image: 0.10

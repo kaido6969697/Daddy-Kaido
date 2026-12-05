@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=66.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "daddykaido"
+version = "0.6.0"
+description = "Autonomous, AI-operated open-source video editing engine (Phase 6: Aankhein / Autonomous QA & Critic)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Daddy Kaido Contributors" }
+]
+dependencies = [
+    "pydantic>=2.0",
+    "typer>=0.9.0",
+    "rich>=13.0.0",
+    "pyyaml>=6.0",
+    "httpx>=0.25.0",
+    "numpy>=1.24.0",
+    "pytest>=7.4.0",
+]
+
+[project.optional-dependencies]
+keyring = ["keyring>=24.0.0"]
+stt = ["faster-whisper>=1.0.0"]
+
+[project.scripts]
+daddykaido = "daddykaido.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]
+markers = [
+    "slow: marks tests that download or run real faster-whisper models",
+    "network: marks tests that call live external HTTP APIs (skipped by default)",
+]
+addopts = "-m 'not network'"

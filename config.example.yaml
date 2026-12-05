@@ -1,0 +1,187 @@
+# Daddy Kaido Example Configuration
+# Copy to ~/.daddykaido/config.yaml or ./config.yaml to customize.
+# Environment variables prefixed with DK_ override top-level or nested settings
+# (for example: DK_WORKSPACE_DIR=/tmp/dk or DK_BADDY__ENABLED=true).
+
+workspace_dir: "~/.daddykaido/workspace"
+user_plugins_dir: "~/.daddykaido/plugins"
+user_skills_dir: "~/.daddykaido/skills"
+user_styles_dir: "~/.daddykaido/styles"
+user_prompts_dir: "~/.daddykaido/prompts"
+providers_file: ""
+secrets_file: "~/.daddykaido/secrets.yaml"
+log_level: "INFO"
+contact: "local@daddykaido.local"
+monetized: true                  # Enforces strict commercial license guardrails (blocks Freesound API)
+
+default_provider: "groq"
+default_model: ""
+disabled_providers: []
+custom_providers: []
+
+baddy:
+  enabled: true
+  mode: "priority"  # "priority" or "fastest"
+  priority_order:
+    - "groq"
+    - "cerebras"
+    - "google_ai_studio"
+    - "openrouter"
+    - "mistral"
+    - "nvidia_nim"
+    - "github_models"
+    - "sambanova"
+    - "together"
+    - "deepinfra"
+    - "fireworks"
+    - "cohere"
+    - "huggingface"
+    - "ollama"
+  hedge_after_ms: 2000
+  never_stop: true
+  privacy_mode: false
+
+hear:
+  default_engine: "stt_faster_whisper"
+  default_model: "small"
+  engine_priority:
+    - "stt_faster_whisper"
+    - "stt_whisper_cpp"
+    - "stt_groq"
+  language: "auto"
+  output_script: "as_asr"  # "as_asr" | "roman" | "devanagari"
+  clean_silence: false
+  asr_gentle_cleanup: false
+  chunk_seconds: 300.0
+  overlap_seconds: 2.0
+  whisper_cpp_bin: "whisper-cli"
+  filler_words:
+    en: ["um", "uh", "er", "ah"]
+    hi: ["अं", "अँ", "उम्म", "हम्म", "मतलब", "यानी", "um", "uh"]
+    ur: ["ام", "اں", "مطلب", "یعنی", "um", "uh"]
+
+brain:
+  default_format: "short"
+  default_style: ""
+  offline_by_default: false
+  max_critic_rounds: 2
+  min_target_score: 0.72
+
+hunt:
+  policy_preset: "strict"          # "strict" | "relaxed" | "custom"
+  library_first: true
+  max_concurrent_downloads: 3
+  download_backup_per_shot: true
+  enable_llm_rerank: false
+  max_rerank_calls: 3
+  credit_pexels_by_default: true
+  credit_pixabay_by_default: true
+  sources:
+    pexels:
+      enabled: true
+      requests_per_window: 200
+      window_seconds: 3600.0
+      monthly_quota: 20000
+      cache_ttl_hours: 24.0
+    pixabay:
+      enabled: true
+      requests_per_window: 100
+      window_seconds: 60.0
+      cache_ttl_hours: 24.0        # Enforced >= 24h per Pixabay API terms
+    wikimedia:
+      enabled: true
+      requests_per_window: 30
+      window_seconds: 60.0
+      cache_ttl_hours: 24.0
+    nasa:
+      enabled: true
+      requests_per_window: 25
+      window_seconds: 60.0
+      cache_ttl_hours: 24.0
+    openverse:
+      enabled: true
+      requests_per_window: 20
+      window_seconds: 60.0
+      cache_ttl_hours: 24.0
+    internet_archive:
+      enabled: false               # OFF by default; opt-in only for verified PD/CC0 items
+      requests_per_window: 15
+      window_seconds: 60.0
+      cache_ttl_hours: 24.0
+
+render:
+  default_preset: "shorts_1080p" # "shorts_1080p" | "youtube_1080p" | "youtube_4k" | "draft_540"
+  fit_mode: "fill"               # "fill" (smart crop) | "blur_bg" (blurred pillarbox/letterbox)
+  max_upscale_factor: 1.8        # Auto-switches to blur_bg when source upscale exceeds 1.8x
+  min_slowdown_factor: 0.75      # Never slow 24/30fps footage below 0.75x; crossfade-loops instead
+  max_freeze_hold_s: 0.8
+  loop_crossfade_s: 0.25
+  normalize_exposure: true       # Samples signalstats YAVG per shot to match luma before grading
+  target_luma: 118.0
+  cache_max_mb: 2048             # Content-addressed SHA-256 segment cache with LRU eviction
+  jobs: 0                        # 0 = max(1, cpu_count - 1)
+  weak_machine: false            # Set true on low-RAM laptops / Termux for fast single-thread tuning
+  prefer_hw_encoder: false       # Probe NVENC / VideoToolbox / QSV / VAAPI before libx264 fallback
+  fonts_dir: "~/.daddykaido/fonts"
+  local_audio_dir: "~/.daddykaido/audio_pack"
+  allow_own_unlicensed_local_audio: false
+  enable_freesound: false        # OFF by default; blocked whenever monetized: true
+  safe_zones:
+    top_pct: 0.08
+    bottom_pct: 0.18
+    side_pct: 0.06
+  polish:
+    enabled: true
+    emphasis_punch_in: true
+    punch_in_scale: 1.05
+    topic_shift_flash: true
+    flash_frames: 2
+    prevent_duplicate_motion_direction: true
+    prevent_black_shot_start: true
+    end_hold_seconds: 0.5
+    subtle_vignette: false
+qa:
+  vision_mode: \"auto\"          # \"auto\" | \"local\" | \"off\" (off = deterministic only, local enforces privacy_mode)
+  target_score: 85.0            # Stop when VideoScore >= this and no blockers remain
+  max_iters: 3                  # Hard cap on auto-re-edit iterations
+  max_calls: 40                 # Hard cap on LLM calls per qa loop run
+  max_minutes: 20.0             # Hard wall-clock budget
+  max_images_per_run: 60        # Hard cap on vision images sent
+  max_changed_fraction: 0.25    # Guard: never mutate >25% of shots in one loop
+  non_regression_shot_drop_max: 8.0
+  plateau_min_gain: 2.0
+  borderline_score_band: [2.3, 3.4]
+  vision_max_px: 768
+  vision_jpeg_quality: 70
+  vision_grid_tiles: 6
+  weights:                      # VideoScore component weights (sum ~100, renormalized when vision off)
+    technical_qc: 20.0
+    visual_relevance: 25.0
+    visual_quality: 15.0
+    pacing_and_variety: 15.0
+    hook: 10.0
+    captions: 5.0
+    audio: 10.0
+  thresholds:                   # Deterministic inspector thresholds
+    frame_sample_width: 320
+    hook_window_s: 5.0
+    min_sharpness_laplacian: 28.0
+    min_mean_luma: 24.0
+    max_mean_luma: 232.0
+    max_clipped_fraction: 0.18
+    watermark_temporal_std_max: 8.5
+    min_caption_contrast_ratio: 3.5
+    max_same_motion_streak: 3
+
+  audio:
+    voice_highpass_hz: 80.0
+    music_base_db: -16.0
+    duck_amount_db: -12.0
+    duck_attack_ms: 20.0
+    duck_release_ms: 400.0
+    sfx_gain_db: -12.0
+    min_sfx_spacing_s: 1.5
+    target_lufs: -14.0
+    target_tp_db: -1.0
+
+

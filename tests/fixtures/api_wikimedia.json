@@ -1,0 +1,68 @@
+{
+  "batchcomplete": "",
+  "query": {
+    "pages": {
+      "1001": {
+        "pageid": 1001,
+        "ns": 6,
+        "title": "File:Ancient Roman Colosseum Sunset.jpg",
+        "imageinfo": [
+          {
+            "size": 3450000,
+            "width": 2400,
+            "height": 1600,
+            "thumburl": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Colosseum.jpg/640px-Colosseum.jpg",
+            "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Colosseum.jpg",
+            "descriptionurl": "https://commons.wikimedia.org/wiki/File:Ancient_Roman_Colosseum_Sunset.jpg",
+            "mime": "image/jpeg",
+            "extmetadata": {
+              "Artist": { "value": "<a href=\"https://commons.wikimedia.org/wiki/User:MarcoPhoto\">Marco Rossi</a>" },
+              "LicenseShortName": { "value": "CC BY 4.0" },
+              "LicenseUrl": { "value": "https://creativecommons.org/licenses/by/4.0" },
+              "ImageDescription": { "value": "Golden hour view of the ancient Roman Colosseum stone arches." },
+              "Categories": { "value": "Ancient Rome|Colosseum|Roman architecture" }
+            }
+          }
+        ]
+      },
+      "1002": {
+        "pageid": 1002,
+        "ns": 6,
+        "title": "File:Restricted_NC_Photo.jpg",
+        "imageinfo": [
+          {
+            "size": 1200000,
+            "width": 1920,
+            "height": 1080,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Restricted.jpg",
+            "mime": "image/jpeg",
+            "extmetadata": {
+              "Artist": { "value": "Some Author" },
+              "LicenseShortName": { "value": "CC BY-NC 4.0" },
+              "LicenseUrl": { "value": "https://creativecommons.org/licenses/by-nc/4.0" }
+            }
+          }
+        ]
+      },
+      "1003": {
+        "pageid": 1003,
+        "ns": 6,
+        "title": "File:Anonymous_CC_BY_Missing_Author.jpg",
+        "imageinfo": [
+          {
+            "size": 1500000,
+            "width": 1920,
+            "height": 1080,
+            "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/MissingAuthor.jpg",
+            "mime": "image/jpeg",
+            "extmetadata": {
+              "Artist": { "value": "" },
+              "LicenseShortName": { "value": "CC BY 4.0" },
+              "LicenseUrl": { "value": "https://creativecommons.org/licenses/by/4.0" }
+            }
+          }
+        ]
+      }
+    }
+  }
+}

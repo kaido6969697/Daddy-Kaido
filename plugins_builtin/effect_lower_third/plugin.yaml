@@ -1,0 +1,12 @@
+name: effect_lower_third
+version: "0.5.0"
+type: effect
+entry: "plugin.py:describe_effect"
+requires: ">=0.5.0"
+description: "Slide-in lower-third title banner."
+params_schema:
+  intensity:
+    type: float
+    default: 0.5
+    min: 0.0
+    max: 1.0

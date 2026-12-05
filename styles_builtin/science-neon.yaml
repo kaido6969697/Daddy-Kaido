@@ -1,0 +1,24 @@
+name: science-neon
+description: Crisp futuristic science & space explainer palette with electric cyan/violet accents and clean diagrams.
+palette: ["#090D16", "#E6F7FF", "#00E5FF", "#9D4EDD"]
+fonts: ["SpaceGrotesk-Bold", "Inter-Bold", "DejaVuSans-Bold"]
+grade: science_neon
+color_grade:
+  brightness: 0.02
+  contrast: 1.15
+  saturation: 1.18
+  temperature: -0.10
+motion_style: precision_zoom
+motion_intensity: 0.68
+caption_style: basic_captions
+caption_position: center
+transition_set: ["cut", "fade_transition"]
+music_mood: synth_curiosity
+sfx_density: 0.55
+visual_keywords: ["laboratory macro", "microscope lens", "deep space", "glowing circuit"]
+shot_type_mix:
+  stock_video: 0.45
+  simple_diagram: 0.20
+  number_counter: 0.15
+  abstract_loop: 0.10
+  text_card: 0.10

@@ -1,0 +1,24 @@
+{
+  "response": {
+    "numFound": 2,
+    "docs": [
+      {
+        "identifier": "pd_steam_locomotive_1920",
+        "title": "Steam Locomotive Industrial Railway 1920",
+        "description": "Public domain archival film of steam locomotive on railway tracks.",
+        "creator": "Prelinger Archives",
+        "licenseurl": "http://creativecommons.org/publicdomain/mark/1.0/",
+        "rights": "Public Domain",
+        "subject": ["steam", "locomotive", "railway", "history"]
+      },
+      {
+        "identifier": "ambiguous_rights_clip",
+        "title": "Unclear Rights Television Clip",
+        "description": "Item without clear public domain license.",
+        "creator": "Unknown Broadcaster",
+        "licenseurl": "",
+        "rights": "Copyright unknown, fair use claimed"
+      }
+    ]
+  }
+}

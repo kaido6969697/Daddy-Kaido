@@ -1,0 +1,24 @@
+name: documentary-dark
+description: High-contrast moody investigative documentary style with cool shadows and punchy yellow highlights.
+palette: ["#0D1117", "#F0F6FC", "#FFD600", "#58A6FF"]
+fonts: ["Inter-Bold", "Roboto-Bold", "DejaVuSans-Bold"]
+grade: documentary_dark
+color_grade:
+  brightness: -0.04
+  contrast: 1.18
+  saturation: 0.85
+  temperature: -0.08
+motion_style: deliberate
+motion_intensity: 0.55
+caption_style: basic_captions
+caption_position: center
+transition_set: ["cut", "fade_transition"]
+music_mood: investigative_pulse
+sfx_density: 0.45
+visual_keywords: ["dramatic lighting", "dark shadow", "macro detail", "cinematic documentary"]
+shot_type_mix:
+  stock_video: 0.50
+  archive_photo: 0.15
+  number_counter: 0.12
+  map: 0.10
+  text_card: 0.13

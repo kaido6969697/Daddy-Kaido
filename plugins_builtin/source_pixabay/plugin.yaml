@@ -1,0 +1,11 @@
+name: source_pixabay
+version: "0.4.0"
+type: source
+entry: "plugin.py:create_source"
+requires: ">=0.4.0"
+description: "Official Pixabay Videos & Photos API source (100 req/60s, >=24h cache, no hotlinking)."
+params_schema:
+  credit_pixabay:
+    type: bool
+    default: false
+    description: "Include optional Pixabay credit line in generated credits.txt."

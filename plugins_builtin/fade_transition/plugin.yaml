@@ -1,0 +1,26 @@
+name: fade_transition
+version: "0.1.0"
+type: transition
+entry: "plugin.py:build_filter"
+requires: ">=0.1.0"
+description: "Smooth alpha/black video fade-in or fade-out transition fragment for FFmpeg."
+params_schema:
+  side:
+    type: str
+    default: "in"
+    description: "Transition direction: 'in' or 'out'."
+  start_time:
+    type: float
+    default: 0.0
+    min: 0.0
+    description: "Start timestamp in seconds for the fade."
+  duration:
+    type: float
+    default: 0.5
+    min: 0.05
+    max: 10.0
+    description: "Duration of the fade in seconds."
+  color:
+    type: str
+    default: "black"
+    description: "Fade target color (e.g. black or white)."

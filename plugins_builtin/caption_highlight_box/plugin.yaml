@@ -1,0 +1,7 @@
+name: caption_highlight_box
+version: "0.5.0"
+type: caption_style
+entry: "plugin.py:get_caption_style"
+requires: ">=0.5.0"
+description: "Opaque dark pill-box high-legibility captions."
+params_schema: {}

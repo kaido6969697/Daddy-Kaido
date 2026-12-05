@@ -1,0 +1,686 @@
+{
+  "schema_version": "1.0",
+  "source_analysis_hash": "fixture20hash0001",
+  "format": "short",
+  "style_preset": "documentary-dark",
+  "shots": [
+    {
+      "id": "shot_001",
+      "beat_id": "beat_01",
+      "start": 0.0,
+      "end": 2.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 1 about gold bullion vault macro.",
+      "visual_intent": "Show Gold bullion vault macro clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Gold bullion vault macro",
+        "alternates": [
+          "gold bars bank",
+          "bullion wealth"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.65,
+      "rationale": ""
+    },
+    {
+      "id": "shot_002",
+      "beat_id": "beat_02",
+      "start": 2.0,
+      "end": 4.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 2 about melting ice cube spotlight.",
+      "visual_intent": "Show Melting ice cube spotlight clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Melting ice cube spotlight",
+        "alternates": [
+          "ice melting water"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.65,
+      "rationale": ""
+    },
+    {
+      "id": "shot_003",
+      "beat_id": "beat_03",
+      "start": 4.0,
+      "end": 6.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 3 about key stat: 92% lose value.",
+      "visual_intent": "Show KEY STAT: 92% LOSE VALUE clearly.",
+      "shot_type": "text_card",
+      "produced_by": "render_engine",
+      "queries": {
+        "primary": "KEY STAT: 92% LOSE VALUE",
+        "alternates": [
+          "statistic text card"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_004",
+      "beat_id": "beat_04",
+      "start": 6.0,
+      "end": 8.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 4 about hourglass sand falling close.",
+      "visual_intent": "Show Hourglass sand falling close clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Hourglass sand falling close",
+        "alternates": [
+          "sand timer clock"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_005",
+      "beat_id": "beat_05",
+      "start": 8.0,
+      "end": 10.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 5 about stock market candlestick screen.",
+      "visual_intent": "Show Stock market candlestick screen clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Stock market candlestick screen",
+        "alternates": [
+          "trading chart finance"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_006",
+      "beat_id": "beat_06",
+      "start": 10.0,
+      "end": 12.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 6 about stacking silver coins table.",
+      "visual_intent": "Show Stacking silver coins table clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Stacking silver coins table",
+        "alternates": [
+          "coins savings bank"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_007",
+      "beat_id": "beat_07",
+      "start": 12.0,
+      "end": 14.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 7 about marble bank facade columns.",
+      "visual_intent": "Show Marble bank facade columns clearly.",
+      "shot_type": "stock_image",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Marble bank facade columns",
+        "alternates": [
+          "bank building marble"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_008",
+      "beat_id": "beat_08",
+      "start": 14.0,
+      "end": 16.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 8 about counting paper currency notes.",
+      "visual_intent": "Show Counting paper currency notes clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Counting paper currency notes",
+        "alternates": [
+          "currency cash wallet"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_009",
+      "beat_id": "beat_09",
+      "start": 16.0,
+      "end": 18.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 9 about chart: purchasing power.",
+      "visual_intent": "Show CHART: PURCHASING POWER clearly.",
+      "shot_type": "simple_diagram",
+      "produced_by": "render_engine",
+      "queries": {
+        "primary": "CHART: PURCHASING POWER",
+        "alternates": [
+          "chart purchasing power"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_010",
+      "beat_id": "beat_10",
+      "start": 18.0,
+      "end": 20.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 10 about vintage brass balance scale.",
+      "visual_intent": "Show Vintage brass balance scale clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Vintage brass balance scale",
+        "alternates": [
+          "justice scale gold"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_011",
+      "beat_id": "beat_11",
+      "start": 20.0,
+      "end": 22.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 11 about ancient roman stone colosseum.",
+      "visual_intent": "Show Ancient Roman stone colosseum clearly.",
+      "shot_type": "archive_photo",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Ancient Roman stone colosseum",
+        "alternates": [
+          "roman ruins history"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_012",
+      "beat_id": "beat_12",
+      "start": 22.0,
+      "end": 24.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 12 about parchment map compass candle.",
+      "visual_intent": "Show Parchment map compass candle clearly.",
+      "shot_type": "stock_image",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Parchment map compass candle",
+        "alternates": [
+          "old map compass"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_013",
+      "beat_id": "beat_13",
+      "start": 24.0,
+      "end": 26.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 13 about deep space spiral galaxy.",
+      "visual_intent": "Show Deep space spiral galaxy clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Deep space spiral galaxy",
+        "alternates": [
+          "galaxy cosmos stars"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_014",
+      "beat_id": "beat_14",
+      "start": 26.0,
+      "end": 28.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 14 about blue planet earth orbit.",
+      "visual_intent": "Show Blue planet earth orbit clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Blue planet earth orbit",
+        "alternates": [
+          "earth satellite nasa"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_015",
+      "beat_id": "beat_15",
+      "start": 28.0,
+      "end": 30.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 15 about developer typing code terminal.",
+      "visual_intent": "Show Developer typing code terminal clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Developer typing code terminal",
+        "alternates": [
+          "programming keyboard python"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_016",
+      "beat_id": "beat_16",
+      "start": 30.0,
+      "end": 32.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 16 about data center server racks.",
+      "visual_intent": "Show Data center server racks clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Data center server racks",
+        "alternates": [
+          "datacenter cloud hardware"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_017",
+      "beat_id": "beat_17",
+      "start": 32.0,
+      "end": 34.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 17 about runner sprinting sunrise track.",
+      "visual_intent": "Show Runner sprinting sunrise track clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Runner sprinting sunrise track",
+        "alternates": [
+          "athlete training morning"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_018",
+      "beat_id": "beat_18",
+      "start": 34.0,
+      "end": 36.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 18 about climber reaching mountain summit.",
+      "visual_intent": "Show Climber reaching mountain summit clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Climber reaching mountain summit",
+        "alternates": [
+          "mountain peak victory"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_019",
+      "beat_id": "beat_19",
+      "start": 36.0,
+      "end": 38.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 19 about ocean waves crashing cliffs.",
+      "visual_intent": "Show Ocean waves crashing cliffs clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Ocean waves crashing cliffs",
+        "alternates": [
+          "ocean waves sea"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [],
+      "confidence": 0.85,
+      "rationale": ""
+    },
+    {
+      "id": "shot_020",
+      "beat_id": "beat_20",
+      "start": 38.0,
+      "end": 40.0,
+      "duration": 2.0,
+      "narration_text": "Narration line 20 about coffee espresso pouring crema.",
+      "visual_intent": "Show Coffee espresso pouring crema clearly.",
+      "shot_type": "stock_video",
+      "produced_by": "asset_hunter",
+      "queries": {
+        "primary": "Coffee espresso pouring crema",
+        "alternates": [
+          "coffee morning cafe"
+        ],
+        "negative_keywords": [
+          "watermark",
+          "blurry",
+          "cartoon"
+        ],
+        "orientation": "portrait"
+      },
+      "camera_motion": "drift",
+      "transition_in": "cut",
+      "transition_out": "cut",
+      "caption_emphasis": [],
+      "sfx_cue": "none",
+      "mood": "focused",
+      "fallback_chain": [
+        {
+          "shot_type": "text_card",
+          "query": "OUTRO CARD",
+          "produced_by": "render_engine"
+        }
+      ],
+      "confidence": 0.85,
+      "rationale": ""
+    }
+  ],
+  "coverage_stats": {
+    "voiceover_duration": 40.0,
+    "covered_duration": 40.0,
+    "coverage_ratio": 1.0,
+    "gap_count": 0,
+    "overlap_count": 0,
+    "cut_aligned_ratio": 0.0
+  },
+  "variety_stats": {
+    "shot_count": 20,
+    "average_shot_duration": 2.0,
+    "unique_shot_types": 5,
+    "max_type_streak": 0,
+    "unique_primary_queries": 20,
+    "shot_type_counts": {},
+    "motion_counts": {}
+  },
+  "warnings": [],
+  "repair_log": [],
+  "plan_score": 88.0,
+  "score_breakdown": {
+    "total": 88.0,
+    "coverage": 20.0,
+    "timing": 0.0,
+    "cut_alignment": 0.0,
+    "variety": 0.0,
+    "query_quality": 0.0,
+    "hook": 0.0,
+    "fallback_readiness": 0.0,
+    "notes": []
+  }
+}
